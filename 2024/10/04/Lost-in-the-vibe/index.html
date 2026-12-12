@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <meta name="author" content="Minfeng Yu">
+
+
+
+
+
+<title>Lost in Vibe | Mason studio</title>
+
+
+
+    <link rel="icon" href="/favicon.ico">
+
+
+
+
+    <!-- stylesheets list from _config.yml -->
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+
+
+
+    <!-- scripts list from _config.yml -->
+    
+    <script src="/js/script.js"></script>
+    
+    <script src="/js/tocbot.min.js"></script>
+    
+
+
+
+    
+    
+        
+    
+
+
+<meta name="generator" content="Hexo 8.1.2">
+<style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+</head>
+
+<body>
+    <script>
+        // this function is used to check current theme before page loaded.
+        (() => {
+            const pagebody = document.getElementsByTagName('body')[0]
+
+            function setTheme(status) {
+
+                if (status === 'dark') {
+                    window.sessionStorage.theme = 'dark'
+                    pagebody.classList.add('dark-theme');
+
+                } else if (status === 'light') {
+                    window.sessionStorage.theme = 'light'
+                    pagebody.classList.remove('dark-theme');
+                }
+            };
+
+            setTheme(window.sessionStorage.theme)
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">Mason studio</a></div>
+            <div class="menu navbar-right">
+                
+                <a class="menu-item" href="/archives">Posts</a>
+                
+                <a class="menu-item" href="/categories">Categories</a>
+                
+                <a class="menu-item" href="/tags">Tags</a>
+                
+                <a class="menu-item" href="/about">About</a>
+                
+                <a class="menu-item" href="/links">Link</a>
+                
+                
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+    
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">Mason studio</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">
+                    <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 17.27q-.213 0-.356-.145T4 16.768t.144-.356t.356-.143h15q.213 0 .356.144q.144.144.144.357t-.144.356t-.356.143zm0-4.77q-.213 0-.356-.144T4 11.999t.144-.356t.356-.143h15q.213 0 .356.144t.144.357t-.144.356t-.356.143zm0-4.77q-.213 0-.356-.143Q4 7.443 4 7.23t.144-.356t.356-.143h15q.213 0 .356.144T20 7.23t-.144.356t-.356.144z"/></svg>
+                    <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Material Symbols Light by Google - https://github.com/google/material-design-icons/blob/master/LICENSE --><path fill="currentColor" d="m12 12.708l-5.246 5.246q-.14.14-.344.15t-.364-.15t-.16-.354t.16-.354L11.292 12L6.046 6.754q-.14-.14-.15-.344t.15-.364t.354-.16t.354.16L12 11.292l5.246-5.246q.14-.14.345-.15q.203-.01.363.15t.16.354t-.16.354L12.708 12l5.246 5.246q.14.14.15.345q.01.203-.15.363t-.354.16t-.354-.16z"/></svg>
+                </div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                
+                <a class="menu-item" href="/archives">Posts</a>
+                
+                <a class="menu-item" href="/categories">Categories</a>
+                
+                <a class="menu-item" href="/tags">Tags</a>
+                
+                <a class="menu-item" href="/about">About</a>
+                
+                <a class="menu-item" href="/links">Link</a>
+                
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if (toggleMenu.classList.contains("active")) {
+            toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        } else {
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+    
+    
+        <div class="post-toc">
+    <div class="tocbot-list">
+    </div>
+    <div class="tocbot-list-menu">
+        <a class="tocbot-toc-expand" onclick="expand_toc()">Expand all</a>
+        <a onclick="go_top()">Back to top</a>
+        <a onclick="go_bottom()">Go to bottom</a>
+    </div>
+</div>
+
+<script>
+    var tocbot_timer;
+    var DEPTH_MAX = 6; // 为 6 时展开所有
+    var tocbot_default_config = {
+        tocSelector: '.tocbot-list',
+        contentSelector: '.post-content',
+        headingSelector: 'h1, h2, h3, h4, h5',
+        orderedList: false,
+        scrollSmooth: true,
+        onClick: extend_click,
+    };
+
+    function extend_click() {
+        clearTimeout(tocbot_timer);
+        tocbot_timer = setTimeout(function() {
+            tocbot.refresh(obj_merge(tocbot_default_config, {
+                hasInnerContainers: true
+            }));
+        }, 420); // 这个值是由 tocbot 源码里定义的 scrollSmoothDuration 得来的
+    }
+
+    document.ready(function() {
+        tocbot.init(obj_merge(tocbot_default_config, {
+            collapseDepth: 1
+        }));
+    });
+
+    function expand_toc() {
+        var b = document.querySelector('.tocbot-toc-expand');
+        var expanded = b.getAttribute('data-expanded');
+        expanded ? b.removeAttribute('data-expanded') : b.setAttribute('data-expanded', true);
+        tocbot.refresh(obj_merge(tocbot_default_config, {
+            collapseDepth: expanded ? 1 : DEPTH_MAX
+        }));
+        b.innerText = expanded ? 'Expand all' : 'Collapse all';
+    }
+
+    function go_top() {
+        window.scrollTo(0, 0);
+    }
+
+    function go_bottom() {
+        window.scrollTo(0, document.body.scrollHeight);
+    }
+
+    function obj_merge(target, source) {
+        for (var item in source) {
+            if (source.hasOwnProperty(item)) {
+                target[item] = source[item];
+            }
+        }
+        return target;
+    }
+</script>
+    
+
+    
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">Lost in Vibe</h1>
+            
+        </header>
+
+        <div class="post-content">
+            <blockquote>
+<p>Just few photos I took in days before.</p>
+</blockquote>
+<h1>Yangtze River</h1>
+<p><img src="https://s2.loli.net/2024/10/04/uRyVpGH2aroUmJl.jpg" alt="photo_2_2024-10-04_23-22-07.jpg"></p>
+<p>Yangtze River Bridge.</p>
+<p><img src="https://s2.loli.net/2024/10/04/DFOj1VJ2WYNvqmt.jpg" alt="photo_4_2024-10-04_23-22-07.jpg"></p>
+<p>I was planed to take this ferry service to the southside of Nanjing. However, too many tourists made me give up the idea.</p>
+<p><img src="https://s2.loli.net/2024/10/04/qmGMaAUlBvfIx7b.jpg" alt="photo_7_2024-10-04_23-22-07.jpg"></p>
+<p>Relief.</p>
+<h1>On the street</h1>
+<p><img src="https://s2.loli.net/2024/10/04/SjIp9Kx2VGWsFYJ.jpg" alt="photo_10_2024-10-04_23-22-07.jpg"></p>
+<p>A interesting name for a road.</p>
+<p><img src="https://s2.loli.net/2024/10/04/NcKLpCMj7DnVmbR.jpg" alt="photo_5_2024-10-04_23-22-07.jpg"></p>
+<p>Sounds like a Internet Cafe.</p>
+<p><img src="https://s2.loli.net/2024/10/04/XQJj8cfdbRZGmCe.jpg" alt="photo_6_2024-10-04_23-22-07.jpg"></p>
+<p>The railway.</p>
+<p><img src="https://s2.loli.net/2024/10/04/9eliuy8qgZj5cHM.jpg" alt="photo_1_2024-10-04_23-22-07.jpg"></p>
+<p>An insane e-bike outfit.</p>
+<p><img src="https://s2.loli.net/2024/10/04/xXBe8h4kCWVULEt.jpg" alt="photo_3_2024-10-04_23-22-07.jpg"></p>
+<p>Truly a strange name for a road in Chinese.</p>
+<p><img src="https://s2.loli.net/2024/10/04/gb6kAC2li3XQrpI.jpg" alt="photo_9_2024-10-04_23-22-07.jpg"></p>
+<p>A very historic road.</p>
+<p><img src="https://s2.loli.net/2024/10/04/EMwomNZHGchBjuW.jpg" alt="photo_8_2024-10-04_23-22-07.jpg"></p>
+<p>I’m not good at playing either Chinese chess or chess, but enjoying watching chess game.</p>
+<p><img src="https://s2.loli.net/2024/10/05/CZzBPX2maexLKF8.jpg" alt="photo_12_2024-10-04_23-22-07.jpg"></p>
+<p>Old building sieged by developed urban area.</p>
+<h1>Specialties</h1>
+<p><img src="https://s2.loli.net/2024/10/05/cdPkYHSBG61ZfTy.jpg" alt="photo_14_2024-10-04_23-22-07.jpg"></p>
+<p>Steamed Milk Egg Custard with Oreo top.</p>
+<p><img src="https://s2.loli.net/2024/10/05/oDdNeW4hV8kcxn6.jpg" alt="photo_13_2024-10-04_23-22-07.jpg"></p>
+<p>Black sesame sweet soup with rice dumplings &amp; Milk brick.</p>
+<p><img src="https://s2.loli.net/2024/10/05/tm8h7YJn3ZCX6LB.jpg" alt="photo_18_2024-10-04_23-22-07.jpg"></p>
+<p>Traditional Xuzhou cuisines.</p>
+<p><img src="https://s2.loli.net/2024/10/05/rJBcXhTWM6naoqK.jpg" alt="photo_11_2024-10-04_23-22-07.jpg"></p>
+<p>Nine-delicacy noodle.</p>
+<p><img src="https://s2.loli.net/2024/10/05/FJw9WKiLPprTYDR.jpg" alt="photo_15_2024-10-04_23-22-07.jpg"></p>
+<p>Nanjing roast duck with sweet brine.</p>
+
+        </div>
+
+        
+        <section class="post-tags">
+            <div>
+                <span>Tag(s):</span>
+                <span class="tag">
+                    
+                    
+                        <a href="/tags/Daily-Life/"># Daily Life</a>
+                    
+                        
+                </span>
+            </div>
+            <div>
+                <a href="javascript:window.history.back();">back</a>
+                <span>· </span>
+                <a href="/">home</a>
+            </div>
+        </section>
+        <section class="post-nav">
+            
+                <a class="prev" rel="prev" href="/2024/10/05/Mason-s-Radio-3/">Mason's Radio#3</a>
+            
+            
+            <a class="next" rel="next" href="/2024/10/02/2-Begin-with-model-free-algorithms/">2. Begin With Model-Free Algorithms</a>
+            
+        </section>
+
+
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Minfeng Yu | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
